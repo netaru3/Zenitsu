@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Zenitsu - Demon Slayer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-image: url('https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 165, 0, 0.2));
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            background: rgba(255, 215, 0, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+            border: 3px solid #ffa500;
+        }
+
+        h1 {
+            color: #2c1810;
+            font-size: 3em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #4a3020;
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+        }
+
+        .post {
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 2px solid #ffd700;
+        }
+
+        .post:last-child {
+            border-bottom: none;
+        }
+
+        .post-title {
+            color: #ffa500;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .post-date {
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .post-content {
+            color: #333;
+            line-height: 1.8;
+            font-size: 1.1em;
+        }
+
+        .quote {
+            background: rgba(255, 215, 0, 0.1);
+            border-left: 4px solid #ffd700;
+            padding: 20px;
+            margin: 20px 0;
+            font-style: italic;
+            color: #555;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: #ffd700;
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .thunder-icon {
+            display: inline-block;
+            color: #ffd700;
+            font-size: 1.5em;
+            animation: flash 2s infinite;
+        }
+
+        @keyframes flash {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><span class="thunder-icon">⚡</span> Blog de Zenitsu <span class="thunder-icon">⚡</span></h1>
+            <p class="subtitle">Usuario del Trueno - Primera Forma</p>
+        </header>
+
+        <div class="content">
+            <article class="post">
+                <h2 class="post-title">¿Qué es un rayo en términos físicos?</h2>
+                <p class="post-date">12 de noviembre, 2025</p>
+                <div class="post-content">
+                    <p>Un rayo es una descarga eléctrica atmosférica que ocurre entre regiones con diferentes potenciales eléctricos dentro de una nube, entre nubes o entre una nube y la Tierra.</p>
+                    <ul style="margin: 20px 0; padding-left: 30px;">
+                        <li><strong>Voltaje promedio:</strong> entre 100 millones y 1.000 millones de voltios (10⁸–10⁹ V).</li>
+                        <li><strong>Corriente:</strong> entre 10.000 y 200.000 amperios (A).</li>
+                        <li><strong>Temperatura del canal de plasma:</strong> puede superar 30.000 °C, unas 5 veces más caliente que la superficie del Sol.</li>
+                    </ul>
+                    <p>Cuando un rayo impacta a una persona, la corriente puede atravesar el cuerpo o viajar por su superficie, provocando paro cardíaco, daños neurológicos, quemaduras internas y externas, y estallido de tejidos por el calor instantáneo.</p>
+                    <div class="quote">
+                        <strong>Fuentes:</strong><br>
+                        • Rakov, V. & Uman, M. (2003). Lightning: Physics and Effects. Cambridge University Press.<br>
+                        • National Weather Service (NWS, EE. UU.): "Lightning Science" (nws.noaa.gov).
+                    </div>
+                </div>
+            </article>
+
+            <article class="post">
+                <h2 class="post-title">⚡ Qué le pasó a Zenitsu (en la ficción)</h2>
+                <p class="post-date">12 de noviembre, 2025</p>
+                <div class="post-content">
+                    <p>En Kimetsu no Yaiba, se menciona que Zenitsu fue alcanzado por un rayo mientras entrenaba con su maestro Jigoro Kuwajima, y que eso le dejó su cabello amarillo y una personalidad temerosa. El evento no se muestra en detalle, pero sirve como metáfora narrativa para simbolizar una "transformación espiritual": el miedo extremo que lo impulsa a dominar el Breath of Thunder (Respiración del Rayo).</p>
+                </div>
+            </article>
+
+            <article class="post">
+                <h2 class="post-title">🧠 ¿Podría alguien sobrevivir científicamente a un rayo?</h2>
+                <p class="post-date">12 de noviembre, 2025</p>
+                <div class="post-content">
+                    <p>Aunque extremadamente improbable, sí hay casos reales de personas que sobrevivieron a impactos directos o cercanos de rayos, llamados <em>survivors of lightning strike</em>.</p>
+                    
+                    <h3 style="color: #ffa500; margin-top: 20px; margin-bottom: 10px;">Mecanismos posibles de supervivencia:</h3>
+                    <ol style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Corriente superficial (efecto flashover):</strong> Parte de la corriente viaja por la superficie del cuerpo (sobre la piel húmeda o la ropa mojada) sin penetrar profundamente, reduciendo el daño interno.</li>
+                        <li><strong>Impacto indirecto o de rebote:</strong> El rayo puede golpear un árbol, poste o el suelo, y parte de la energía se transfiere por conducción o arco secundario al cuerpo humano, causando lesiones pero no la muerte.</li>
+                        <li><strong>Tiempo de exposición ultra breve:</strong> La descarga dura menos de 1 milisegundo, por lo que el cuerpo no siempre llega a calentarse al punto de la incineración.</li>
+                    </ol>
+                    
+                    <div class="quote">
+                        <strong>Fuentes:</strong><br>
+                        • Cooper, M. A. (2001). "Lightning Injuries: Prognostic Indicators." Annals of Emergency Medicine, 37(3).<br>
+                        • Andrews, C. J., & Cooper, M. A. (2021). Lightning Injuries and Lightning Safety. Springer.
+                    </div>
+                </div>
+            </article>
+
+            <article class="post">
+                <h2 class="post-title">⚙️ Hipótesis "Zenitsu": ¿cómo habría sobrevivido?</h2>
+                <p class="post-date">12 de noviembre, 2025</p>
+                <div class="post-content">
+                    <p>Si tratamos de racionalizarlo científicamente:</p>
+                    <ol style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Impacto indirecto:</strong> El rayo podría haber golpeado el suelo o una estructura cercana, y Zenitsu habría recibido una fracción de la energía (por corriente de paso).</li>
+                        <li><strong>Conductividad superficial:</strong> Si estaba empapado por la lluvia o sudor, la corriente podría haber viajado por su piel en lugar de atravesar su corazón o cerebro.</li>
+                        <li><strong>Paro cardíaco reversible:</strong> Si colapsó brevemente, su maestro podría haberle hecho reanimación.</li>
+                        <li><strong>Efectos secundarios permanentes:</strong> Su cabello amarillento se puede explicar (en tono ficticio) por oxidación y degradación térmica de la melanina capilar —aunque en la realidad eso no sería homogéneo ni estéticamente perfecto.</li>
+                    </ol>
+                </div>
+            </article>
+
+            <article class="post">
+                <h2 class="post-title">💡 Conclusión</h2>
+                <p class="post-date">12 de noviembre, 2025</p>
+                <div class="post-content">
+                    <p>Zenitsu no habría sobrevivido a un rayo directo según las leyes de la física. Pero usando un enfoque semirrealista:</p>
+                    <ul style="margin: 20px 0; padding-left: 30px;">
+                        <li>podría haber recibido un impacto lateral o parcial,</li>
+                        <li>haber sufrido un trauma eléctrico grave,</li>
+                        <li>y haber sobrevivido con secuelas (como alteraciones neurológicas o del sistema nervioso autónomo, lo cual encaja con su ansiedad y sus "ataques eléctricos").</li>
+                    </ul>
+                    <div class="quote">
+                        El rayo, en la narrativa, simboliza su despertar y su potencial oculto más que un evento físico posible.
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <footer>
+            <p><span class="thunder-icon">⚡</span> Zenitsu Agatsuma - Cazador de Demonios <span class="thunder-icon">⚡</span></p>
+            <p>© 2025 - Cuerpo de Exterminio de Demonios</p>
+        </footer>
+    </div>
+</body>
+</html>
